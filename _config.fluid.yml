@@ -1,0 +1,28 @@
+# 主题覆盖配置（_config.fluid.yml）
+
+lazyload:
+  enable: true
+  onlypost: true
+  loading_img: /img/loading.gif
+  offset_factor: 2
+
+about:
+  name: "数字与星星"
+  intro: ""
+  avatar: /img/mmexport1778742425698.jpg
+  icons: []
+
+tag:
+  tagcloud:
+    min_font: 20
+    max_font: 20
+    start_color: "#bbe"
+    end_color: "#bbe"
+
+navbar:
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
+    - { name: "管理", link: "/admin/", icon: "iconfont icon-setting-fill" }
